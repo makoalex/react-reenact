@@ -17,7 +17,7 @@ export default function Player({ initialName, info, ...props }) {
   const handleChange = (e) => {
     setPlayerName(e.target.value);
   };
-
+  
 
   let editablePlayerName = <span className="player-name">{playerName}</span>;
   if (isEditing) {

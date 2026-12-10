@@ -165,3 +165,33 @@ h1 {
     inset 0px -4px 4px -3px #3a026f,
     inset 0px 0px 24px -3px #370368;
 }
+
+#game-board ol {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  margin-bottom: 2rem;
+} 
+
+li::marker {
+  content: "";
+}
+
+
+#game-board button {
+  
+  width: 8rem;
+  height: 8rem;
+  border: none;
+  background: #aca788;
+  color: #3f3b00;
+  font-size: 5rem;
+  cursor: pointer;
+  font-family: 'Caprasimo', cursive;
+  padding: 1rem;
+}
+
+

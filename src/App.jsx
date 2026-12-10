@@ -2,6 +2,7 @@ import { useState } from "react";
 
 import "./App.css";
 import Player from "./assets/components/Player";
+import GameBoard from "./assets/components/GameBoard";
 
 function App() {
   return (
@@ -13,10 +14,12 @@ function App() {
 
        
         </ol>
-        Game Board
+      <GameBoard />
       </div>
     </main>
   );
 }
 
 export default App;
+
+
